@@ -48,6 +48,7 @@ On the `main` branch, not yet on PyPI. Help texts mark these options with `v0.6.
 - Ranking and Monte Carlo sign-flip tests are about 4.8 times faster on large comparisons, with bit-for-bit identical results for every seed (#73, #240).
 
 ### Fixed
+- **Anthropic provider check:** follow model list pages to find the configured model (#380).
 - **Packaging:** include Hypothesis in the `all` extra so property-based tests collect after installing `.[all]` (#371).
 - Keep Unicode line and paragraph separators (such as `U+2028`) inside JSONL records in the response cache, history store, run log reader, annotation importer and contamination corpus reader (#288, #289).
 - JSONL dataset files keep Unicode line and paragraph separators (such as `U+2028`) inside a record: dataset loading, `import-dataset` and quality audits split records on newlines only (#286).
